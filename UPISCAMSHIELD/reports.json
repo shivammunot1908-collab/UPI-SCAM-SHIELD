@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-12-16 13:35",
+    "upi_id": "Not provided",
+    "snippet": "Buy 1L shares of Bse listed green Energy Multibagger Ashnisha Ind.\nBse code (541702) @$3.8...",
+    "scam_type": "Low Risk / No Obvious Scam Signals",
+    "risk_score": 15
+  },
+  {
+    "timestamp": "2026-12-16 12:11",
+    "upi_id": "cafegoodluck@okhdfcbank",
+    "snippet": "Thanks for visiting Cafe Goodluck Pune. Your bill for cold coffee and bun maska is Rs. 180... | कैफे गुडलक पुणे आने के लिए धन्यवाद। कोल्ड कॉफी और बन मस्का का बिल ₹180 है...",
+    "scam_type": "Fake KYC / Bank Impersonation",
+    "risk_score": 50
+  },
+  {
+    "timestamp": "2026-12-16 12:06",
+    "upi_id": "9823456710@ybl",
+    "snippet": "FINAL NOTICE: Your MSEDCL electricity power supply will be disconnected tonight at 9:30 PM... | अंतिम चेतावनी: आज रात 9:30 बजे आपकी बिजली काट दी जाएगी...",
+    "scam_type": "Electricity / Utility Bill Urgency",
+    "risk_score": 70
+  },
+  {
+    "timestamp": "2026-12-16 12:01",
+    "upi_id": "amazon-cashback@okicici",
+    "snippet": "Dear Customer, your Amazon Pay cashback of Rs. 2,499 is approved! Scan the QR code or appr... | प्रिय ग्राहक, आपका ₹2,499 Amazon Pay कैशबैक स्वीकृत है! QR कोड स्कैन करें या...",
+    "scam_type": "Refund / Collect Trap",
+    "risk_score": 90
+  }
+]
